@@ -1,5 +1,10 @@
 # LTER-LIFE Metadata Harvester
 
+[![Tests](https://github.com/LTER-LIFE/LTER-LIFE-MetadataHarvester/actions/workflows/tests.yml/badge.svg)](https://github.com/LTER-LIFE/LTER-LIFE-MetadataHarvester/actions/workflows/tests.yml)
+[![License: MIT](https://img.shields.io/badge/License-MIT-blue.svg)](LICENSE)
+
+**Operational service:** <https://lter-life-harvester.qcdis.org>
+
 The **LTER-LIFE Metadata Harvester** is a FastAPI-based software pipeline for discovering, harmonising, enriching, and integrating metadata from heterogeneous scientific repositories into the **LTER-LIFE Digital Twin Catalogue**.
 
 The harvester connects to repositories and catalogues through multiple metadata protocols, transforms heterogeneous metadata into the **LTER-LIFE metadata schema**, generates machine-actionable **JSON-LD**, and supports publication of new records to the LTER-LIFE GeoNetwork catalogue.
@@ -209,7 +214,8 @@ The `.env` file is excluded through `.gitignore` and must not be committed to ve
 
 ## Run Locally
 
-Start the FastAPI application:
+The operational instance runs at <https://lter-life-harvester.qcdis.org> (deployment notes in
+[DEPLOY.md](DEPLOY.md)). To run your own copy, start the FastAPI application:
 
 ```bash
 uvicorn api:app --reload
