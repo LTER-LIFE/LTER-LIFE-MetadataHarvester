@@ -3,7 +3,6 @@
 [![Tests](https://github.com/LTER-LIFE/LTER-LIFE-MetadataHarvester/actions/workflows/tests.yml/badge.svg)](https://github.com/LTER-LIFE/LTER-LIFE-MetadataHarvester/actions/workflows/tests.yml)
 [![License: MIT](https://img.shields.io/badge/License-MIT-blue.svg)](LICENSE)
 
-**Operational service:** <https://lter-life-harvester.qcdis.org>
 
 The **LTER-LIFE Metadata Harvester** is a FastAPI-based software pipeline for discovering, harmonising, enriching, and integrating metadata from heterogeneous scientific repositories into the **LTER-LIFE Digital Twin Catalogue**.
 
