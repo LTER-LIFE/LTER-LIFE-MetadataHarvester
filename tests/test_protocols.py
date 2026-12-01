@@ -230,3 +230,42 @@ def test_live_portal_returns_mappable_records(source):
     )
     mapped = result.get("mapped_records") or []
     assert mapped, f"{source}: no records mapped"
+
+
+# ---------------------------------------------------------------- STAC
+
+class FakeStacClient:
+    """Serves an 'endless' catalogue and counts how many items were fetched."""
+
+    def __init__(self):
+        self.fetched = 0
+        self.search_kwargs = None
+
+    def search(self, **kwargs):
+        self.search_kwargs = kwargs
+        client = self
+
+        class Search:
+            def items(self):
+                n = 0
+                while kwargs.get("max_items") is None or n < kwargs["max_items"]:
+                    if n >= 10_000:
+                        raise AssertionError("harvest tried to download the whole catalogue")
+                    client.fetched += 1
+                    n += 1
+                    yield type("Item", (), {"to_dict": lambda self, i=n: {"id": i}})()
+
+        return Search()
+
+
+def test_stac_asks_the_server_for_only_max_records(monkeypatch):
+    import protocols.stac as stac
+
+    client = FakeStacClient()
+    monkeypatch.setattr(stac.Client, "open", lambda url: client)
+
+    records = stac.harvest_stac("https://stac.example/api", max_records=3)
+
+    assert [r["id"] for r in records] == [1, 2, 3]
+    assert client.search_kwargs["max_items"] == 3
+    assert client.fetched == 3
