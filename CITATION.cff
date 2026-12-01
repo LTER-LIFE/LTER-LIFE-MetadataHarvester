@@ -12,6 +12,9 @@ authors:
   - given-names: Nafiseh
     family-names: Soveizi
 repository-code: "https://github.com/LTER-LIFE/LTER-LIFE-MetadataHarvester"
+url: "https://lter-life-harvester.qcdis.org"
+version: "0.1.0"
+date-released: "2026-12-01"
 license: MIT
 keywords:
   - metadata harvesting
