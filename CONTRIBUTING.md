@@ -28,7 +28,8 @@ Open an issue with:
      (replace e-mail addresses and other personal data);
    - harvesting changes: a test against a fake HTTP layer, as in `tests/test_protocols.py`;
    - a bug you cannot fix yet: a `@pytest.mark.xfail(strict=True, reason=...)` test that describes it.
-4. Open a pull request that explains why the change is needed and how you checked it.
+4. Add a line under `## [Unreleased]` in [CHANGELOG.md](CHANGELOG.md) for user-visible changes.
+5. Open a pull request that explains why the change is needed and how you checked it.
    CI runs the linter and the tests on Python 3.11–3.13.
 
 Before merging a change that touches harvesting, run the live checks against the real portals:
