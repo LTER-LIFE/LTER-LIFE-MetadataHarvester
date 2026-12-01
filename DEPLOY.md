@@ -1,4 +1,4 @@
-# Deploying the harvester on the VM (145.100.135.123)
+# Deploying the harvester on the VM
 
 The app is a single FastAPI process. Harvest jobs run in **background threads inside
 that one process** and their state lives in memory, so it must run as
