@@ -255,3 +255,10 @@ The work contributes to research on making distributed models, datasets, softwar
 ## Status
 
 Research software under active development.
+
+## Contributing, citation and licence
+
+- Contributions are welcome; see [CONTRIBUTING.md](CONTRIBUTING.md).
+- If you use the harvester in your work, please cite it using [CITATION.cff](CITATION.cff)
+  (GitHub's "Cite this repository" button).
+- Released under the [MIT License](LICENSE).

@@ -1,0 +1,24 @@
+cff-version: 1.2.0
+message: "If you use this software, please cite it as below."
+type: software
+title: "LTER-LIFE Metadata Harvester"
+abstract: >-
+  A FastAPI-based pipeline that harvests metadata from heterogeneous
+  scientific repositories (OAI-PMH, CSW, GBIF, Zenodo, STAC, GeoNetwork,
+  OData), maps it to the LTER-LIFE metadata schema, optionally enriches
+  missing fields with an LLM, and publishes JSON-LD records to the
+  LTER-LIFE Digital Twin Catalogue.
+authors:
+  - given-names: Nafiseh
+    family-names: Soveizi
+repository-code: "https://github.com/LTER-LIFE/LTER-LIFE-MetadataHarvester"
+license: MIT
+keywords:
+  - metadata harvesting
+  - FAIR
+  - research data catalogue
+  - OAI-PMH
+  - CSW
+  - JSON-LD
+  - digital twin
+  - LTER-LIFE
