@@ -6,6 +6,16 @@ All notable changes to this project are documented here. The format follows
 
 ## [Unreleased]
 
+### Changed
+- Zenodo mapping rewritten field by field to follow the reviewed
+  Zenodo → LTER-LIFE mapping workbook (V3): metadata date in UTC, version DOI,
+  FDC-GDMT resource types (never defaulted to Dataset), contact points by role,
+  licence and access-rights terms, file download links paired with their size,
+  and fields the workbook says to leave empty. Uncertain values are left
+  empty and flagged with a `review` note instead of guessed.
+- Zenodo is harvested in its InvenioRDM JSON format; file download links are
+  fetched when the search results leave them out.
+
 ## [0.1.0] - 2026-12-01
 
 First tagged release. The harvester has been running as the operational

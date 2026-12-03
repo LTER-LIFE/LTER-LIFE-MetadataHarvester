@@ -2,6 +2,10 @@
 import time
 import requests
 
+RDM_JSON = "application/vnd.inveniordm.v1+json"
+FILE_LIST_RETRIES = 3
+FILE_LIST_DELAY = 0.5
+
 
 def _build_query(start_date=None, end_date=None, include_terms=None, clauses=None) -> str:
     """
@@ -69,7 +73,9 @@ def harvest_zenodo(api_url: str, max_records: int = None,
     if query:
         params["q"] = query
 
-    headers = {"User-Agent": "LTER-LIFE-Harvester/1.0"}
+    # InvenioRDM JSON: the format the Zenodo -> LTER-LIFE mapping is written for
+    # (pids.doi, metadata.subjects, metadata.publisher, access.status, ...).
+    headers = {"User-Agent": "LTER-LIFE-Harvester/1.0", "Accept": RDM_JSON}
 
     if stats is not None:
         stats["server_side_request"] = {
@@ -154,5 +160,50 @@ def harvest_zenodo(api_url: str, max_records: int = None,
     else:
         print(f"⚠️ Hit MAX_PAGES={MAX_PAGES} safety ceiling, stopping harvest early.", flush=True)
 
+    _attach_file_lists(results, headers, _emit)
     print(f"✅ Total Zenodo records harvested: {len(results)}")
     return results
+
+
+def _has_content_links(record: dict) -> bool:
+    entries = (record.get("files") or {}).get("entries") or {}
+    entries = entries.values() if isinstance(entries, dict) else entries
+    return any(((e or {}).get("links") or {}).get("content") for e in entries)
+
+
+def _attach_file_lists(records: list[dict], headers: dict, emit=None) -> None:
+    """
+    Search results list each file's key and size but not its download link.
+    The mapping reads Access URL from the file-list response
+    (entries[].links.content), so fetch it for every record that has files
+    but no links, and attach it as record["file_list"]. A record whose file
+    list cannot be fetched is kept; the mapper then flags Access URL for review.
+    """
+    todo = [r for r in records
+            if isinstance(r, dict) and (r.get("files") or {}).get("count")
+            and not _has_content_links(r) and (r.get("links") or {}).get("files")]
+    if not todo:
+        return
+    if emit:
+        emit(f"Zenodo: fetching file download links for {len(todo)} records.")
+
+    # The file-list endpoint only serves plain JSON (406 for the RDM media type).
+    list_headers = {**headers, "Accept": "application/json"}
+    for record in todo:
+        url = record["links"]["files"]
+        for attempt in range(1, FILE_LIST_RETRIES + 1):
+            try:
+                resp = requests.get(url, headers=list_headers, timeout=60)
+            except requests.exceptions.RequestException as e:
+                print(f"🌐 File list for record {record.get('id')} failed ({type(e).__name__}).", flush=True)
+                time.sleep(min(5 * attempt, 30))
+                continue
+            if resp.status_code == 429 or resp.status_code >= 500:
+                time.sleep(int(resp.headers.get("Retry-After", 0)) or min(5 * attempt, 30))
+                continue
+            if resp.status_code < 400:
+                record["file_list"] = resp.json()
+            else:
+                print(f"⚠️ File list for record {record.get('id')} returned {resp.status_code}.", flush=True)
+            break
+        time.sleep(FILE_LIST_DELAY)

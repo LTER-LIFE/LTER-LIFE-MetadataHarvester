@@ -1,6 +1,6 @@
 """
-Converters: one real record per source (tests/fixtures, recorded 2026-11-26,
-e-mail addresses replaced) mapped to the LTER-LIFE schema.
+Converters: one real record per source (tests/fixtures, recorded 2026-11-26;
+Zenodo re-recorded 2026-12-03 as InvenioRDM JSON; e-mail addresses replaced) mapped to the LTER-LIFE schema.
 
 Contract shared by every mapper:
   - every LTER-LIFE field is present, as {"value": ..., "raw_fields": [...]}
@@ -46,6 +46,9 @@ def dans():
 
 # ---------------------------------------------------------------- contract
 
+# Extra keys a mapper may add (see converters/zenodo_mapper.py).
+OPTIONAL_KEYS = {"review", "uri", "free_text", "source_id", "unit", "distributions"}
+
 ALL_MAPPERS = [
     ("zenodo", ZENODO_MAPPING),
     ("gbif", GBIF_MAPPING),
@@ -59,7 +62,8 @@ def test_every_schema_field_is_present(name, mapping, request):
     mapped = request.getfixturevalue(name)
     assert set(mapped) == set(mapping)
     for field, entry in mapped.items():
-        assert set(entry) == {"value", "raw_fields"}, field
+        assert {"value", "raw_fields"} <= set(entry), field
+        assert set(entry) <= {"value", "raw_fields"} | OPTIONAL_KEYS, field
         assert entry["value"] not in ("", None, []), field
 
 
@@ -79,50 +83,35 @@ def test_broken_xml_gives_empty_record_instead_of_crashing(mapper):
 
 
 # ---------------------------------------------------------------- Zenodo
+# Field-by-field rules are tested in test_zenodo_mapping.py; here the recorded
+# record (InvenioRDM JSON) as a whole.
 
 def test_zenodo_core_fields(zenodo):
     assert zenodo["Title"]["value"] == (
         "Data from: Consensus forecasting of intertidal seagrass habitat in the Wadden Sea"
     )
     assert "Zostera marina" in zenodo["Keyword"]["value"]
-    assert "Folmer, Eelke O." in zenodo["Creator"]["value"]
-    assert "*https://zenodo.org/records/5001184" in as_list(zenodo["Landing page"]["value"])
-    assert "*10.5061/dryad.q9c54" in as_list(zenodo["Identifier"]["value"])
+    assert zenodo["Creator"]["value"][0] == "Folmer, Eelke O."
+    assert zenodo["Landing page"]["value"] == "https://zenodo.org/records/5001184"
+    assert zenodo["Identifier"]["value"] == "10.5061/dryad.q9c54"
+    assert zenodo["Publisher"]["value"] == "Zenodo"
+    assert zenodo["Resource type"]["value"] == "*Dataset"
+    assert zenodo["License"]["value"] == "*CC0 1.0"
+    assert zenodo["Access rights"]["value"] == "Open access"
+    assert "*Wadden Sea" in zenodo["Spatial coverage"]["value"]
 
 
-def test_zenodo_reads_fields_nested_under_metadata():
-    record = {"id": 1, "metadata": {"title": "T", "keywords": ["k1", "k2"]}}
-    mapped = map_zenodo_record_to_lterlife(record)
-    assert mapped["Title"]["value"] == "T"
-    assert mapped["Keyword"]["value"] == ["k1", "k2"]
-
-
-def test_zenodo_license_is_mapped(zenodo):
-    # The REST API nests it: "license": {"id": "cc-zero"}
-    assert zenodo["License"]["value"] == "cc-zero"
-
-
-def test_zenodo_plain_string_license_still_works():
-    assert map_zenodo_record_to_lterlife({"license": "CC-BY-4.0"})["License"]["value"] == "CC-BY-4.0"
+def test_zenodo_record_files_become_paired_access_urls(zenodo):
+    urls = as_list(zenodo["Access URL"]["value"])
+    assert urls[0] == "*https://zenodo.org/api/records/5001184/files/3_train.R/content"
+    assert [d["url"] for d in zenodo["Access URL"]["distributions"]] == [u[1:] for u in urls]
+    assert zenodo["Size (byte size)"]["value"] == "-" and zenodo["Size (byte size)"]["review"]
 
 
 def test_zenodo_values_are_not_python_dict_reprs(zenodo):
     for field, entry in zenodo.items():
         for value in as_list(entry["value"]):
             assert "{'" not in value, (field, value)
-
-
-def test_zenodo_list_items_use_their_representative_value(zenodo):
-    assert "*Wadden Sea" in zenodo["Spatial coverage"]["value"]              # locations[].place
-    assert "*10.1111/1365-2664.12681" in zenodo["Identifier"]["value"]       # related_identifiers[].identifier
-
-
-def test_zenodo_list_item_without_representative_key_is_flattened():
-    from converters.zenodo_mapper import _flatten
-
-    assert _flatten({"dates": [{"start": "2010", "end": "2020"}]}) == {
-        "dates.start": ["2010"], "dates.end": ["2020"],
-    }
 
 
 # ---------------------------------------------------------------- GBIF (EML)
