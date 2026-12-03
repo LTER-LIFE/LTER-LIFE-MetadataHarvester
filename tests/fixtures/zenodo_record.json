@@ -1,110 +1,7 @@
 {
+  "id": "5001184",
   "created": "2021-06-20T18:40:14.801040+00:00",
-  "modified": "2022-06-01T13:44:03.528569+00:00",
-  "id": 5001184,
-  "conceptrecid": "5001183",
-  "doi": "10.5061/dryad.q9c54",
-  "doi_url": "https://doi.org/10.5061/dryad.q9c54",
-  "metadata": {
-    "title": "Data from: Consensus forecasting of intertidal seagrass habitat in the Wadden Sea",
-    "doi": "10.5061/dryad.q9c54",
-    "publication_date": "2016-08-10",
-    "description": "After the dramatic eutrophication-induced decline of intertidal seagrasses in the 1970s, the Wadden Sea has shown diverging developments. In the northern Wadden Sea, seagrass beds have expanded and become denser, while in the southern Wadden Sea, only small beds with low shoot densities are found. A lack of documentation of historical distributions hampers conservation management. Yet, the recovery in the northern Wadden Sea provides opportunity to construct robust habitat suitability models to support management.\nWe tuned habitat distribution models based on 17 years of seagrass surveys in the northern Wadden Sea and high-resolution hydrodynamics and geomorphology for the entire Wadden Sea using five machine learning approaches. To obtain geographically transferable models, hyperparameters were tuned on the basis of prediction accuracy assessed by non-random, spatial cross-validation. The spatial cross-validation methodology was combined with a consensus modelling approach.\nThe predicted suitability scores correlated amongst each other and with the hold-out observations in the training area indicating that the models converged and were transferable across space. Prediction accuracy was improved by averaging the predictions of the best models.\nWe graphically examined the relationship between the consensus suitability score and independent presence-only data from outside the training area using the area-adjusted seagrass frequency per suitability class (continuous Boyce index). The Boyce index was positively correlated with the suitability score indicating the adequacy of the prediction methodology.\nWe used the plot of the continuous Boyce index against habitat suitability score to demarcate three habitat classes – unsuitable, marginal and suitable – for the entire international Wadden Sea. This information is valuable for habitat conservation and restoration management.\nDivergence between predicted suitability and actual distributions from the recent past indicates that unaccounted factors limit seagrass development in the southern Wadden Sea.\nSynthesis and applications. Our methodology and data enabled us to produce a robust and validated consensus habitat suitability model. We identified highly suitable areas where intertidal seagrass meadows may establish and persist. Our work provides scientific underpinning for effective conservation planning in a dynamic landscape and sets monitoring priorities.",
-    "access_right": "open",
-    "creators": [
-      {
-        "name": "Folmer, Eelke O.",
-        "affiliation": "Utrecht University"
-      },
-      {
-        "name": "van Beusekom, Justus E. E.",
-        "affiliation": "Alfred-Wegener-Institut Helmholtz-Zentrum für Polar- und Meeresforschung, Bremerhaven, Germany"
-      },
-      {
-        "name": "Dolch, Tobias",
-        "affiliation": "Alfred Wegener Institute for Polar and Marine Research"
-      },
-      {
-        "name": "Gräwe, Ulf",
-        "affiliation": "Leibniz Institute for Baltic Sea Research"
-      },
-      {
-        "name": "van Katwijk, Marieke M.",
-        "affiliation": "Radboud University Nijmegen"
-      },
-      {
-        "name": "Kolbe, Kerstin",
-        "affiliation": "Lower Saxony Water Management; Coastal Defence and Nature Conservation Agency (NLWKN); Am Sportplatz 23 Norden D-26506 Germany*"
-      },
-      {
-        "name": "Philippart, Catharina J. M.",
-        "affiliation": "Royal Netherlands Institute for Sea Research"
-      },
-      {
-        "name": "Philippart, Catharina J.M.",
-        "affiliation": "Utrecht University"
-      }
-    ],
-    "keywords": [
-      "habitat management",
-      "Zostera marina",
-      "Boyce index",
-      "model transferability",
-      "Zostera noltii",
-      "Habitat Distribution Model",
-      "ensemble forecasting"
-    ],
-    "related_identifiers": [
-      {
-        "identifier": "10.1111/1365-2664.12681",
-        "relation": "isCitedBy",
-        "scheme": "doi"
-      }
-    ],
-    "locations": [
-      {
-        "place": "Netherlands"
-      },
-      {
-        "place": "Denmark"
-      },
-      {
-        "place": "North Sea"
-      },
-      {
-        "place": "Wadden Sea"
-      },
-      {
-        "place": "Germany"
-      }
-    ],
-    "resource_type": {
-      "title": "Dataset",
-      "type": "dataset"
-    },
-    "license": {
-      "id": "cc-zero"
-    },
-    "communities": [
-      {
-        "id": "dryad"
-      }
-    ],
-    "relations": {
-      "version": [
-        {
-          "index": 0,
-          "is_last": true,
-          "parent": {
-            "pid_type": "recid",
-            "pid_value": "5001183"
-          }
-        }
-      ]
-    },
-    "notes": "<div class=\"o-metadata__file-usage-entry\">distance to land (geotif, epsg:3035)<div class=\"o-metadata__file-description\">used for imputing sediment</div><div class=\"o-metadata__file-name\">dland.tif<br></div></div><div class=\"o-metadata__file-usage-entry\">mean exposure time (geotif, epsg:3035)<div class=\"o-metadata__file-description\">Exposure time of the intertidal flats: mean fraction of time (between 0 and 1) that the seafloor is exposed to air.</div><div class=\"o-metadata__file-name\">exp.mean.tif<br></div></div><div class=\"o-metadata__file-usage-entry\">intertidal regions (geotif, epsg:3035)<div class=\"o-metadata__file-description\">Intertidal regions in the Wadden Sea: 1. Denmark; 2. Schleswig-Holstein; 3. Lower Saxony; 4. Netherlands</div><div class=\"o-metadata__file-name\">region.tif<br></div></div><div class=\"o-metadata__file-usage-entry\">seagrass occupation (geotif, epsg:3035)<div class=\"o-metadata__file-description\">Proportion of the 17 years that a cell was occupied. These data cover Schleswig-Holstein.</div><div class=\"o-metadata__file-name\">sg.prop.tif<br></div></div><div class=\"o-metadata__file-usage-entry\">bottom shear stress (geotif, epsg:3035)<div class=\"o-metadata__file-description\">mean bottom shear stress due to currents</div><div class=\"o-metadata__file-name\">taub.mean.tif<br></div></div><div class=\"o-metadata__file-usage-entry\">bottom shear stress Q75 (geotif, epsg:3035)<div class=\"o-metadata__file-description\">75th percentile of bottom shear stress due to currents</div><div class=\"o-metadata__file-name\">taub.Q75.tif<br></div></div><div class=\"o-metadata__file-usage-entry\">slope of seaflooor (geotif, epsg:3035)<div class=\"o-metadata__file-name\">slope.tif<br></div></div><div class=\"o-metadata__file-usage-entry\">tidal basins (geotif, epsg:3035)<div class=\"o-metadata__file-description\">39 tidal basin of the Wadden Sea. They are used to split the Schleswig-Holstein training area data for spatial cross-validation.</div><div class=\"o-metadata__file-name\">TB.tif<br></div></div><div class=\"o-metadata__file-usage-entry\">func_seagrass R script with libraries and helper functions<div class=\"o-metadata__file-name\">func_seagrass.R<br></div></div><div class=\"o-metadata__file-usage-entry\">1_impute: R script for imputation of sediment data<div class=\"o-metadata__file-name\">1_impute.R<br></div></div><div class=\"o-metadata__file-usage-entry\">2_prepare: R-script spatial subsetting and transformation<div class=\"o-metadata__file-name\">2_prepare.R<br></div></div><div class=\"o-metadata__file-usage-entry\">3_train: R-script model training<div class=\"o-metadata__file-description\">This script trains the ML algorithms on the basis of spatial and random cross-validation. It applies the caret machinery.</div><div class=\"o-metadata__file-name\">3_train.R<br></div></div><div class=\"o-metadata__file-usage-entry\">4_gop: R-script for computing goodness of prediction<div class=\"o-metadata__file-description\">Goodness of Prediction is computed for all models based on random and spatial cross-validation. The gop of the consensus model is also computed. The script outputs the predictions of the best (lowest RMSE) models and latex tables.</div><div class=\"o-metadata__file-name\">4_gop.R<br></div></div><div class=\"o-metadata__file-usage-entry\">5_ensemble: R-script for constructing the ensemble of predictions<div class=\"o-metadata__file-name\">5_ensemble.R<br></div></div><div class=\"o-metadata__file-usage-entry\">6_consensus: R script to produce the consensus predictions<div class=\"o-metadata__file-description\">This script produces the consensus predictions (weighted average and weighted prediction variance) on the basis of the ensemble of predictions. It also adds the presence only data.</div><div class=\"o-metadata__file-name\">6_consensus.R<br></div></div><div class=\"o-metadata__file-usage-entry\">7_Boyce: R script for validation with presence-only data<div class=\"o-metadata__file-description\">Area-adjusted frequency of the presence of seagrass (\"continuous Boyce index\") vs HSS (habitat suitability score) on the basis of a rolling mean.</div><div class=\"o-metadata__file-name\">7_Boyce.R<br></div></div><div class=\"o-metadata__file-usage-entry\">Presence only shapefile<div class=\"o-metadata__file-description\">A shapefile (epsg:3035) with observations/occurrences of seagrass. It is presence-only because absences are not systematically scored.</div><div class=\"o-metadata__file-name\">shapefile_presence_only.zip<br></div></div><div class=\"o-metadata__file-usage-entry\">sessionInfo<div class=\"o-metadata__file-description\">The output of the R-function sessionInfo() which shows the used versions of R and packages.</div><div class=\"o-metadata__file-name\"></div></div><div class=\"o-metadata__file-usage-entry\">Consensus habitat suitability scores (geotif; epsg:3035)<div class=\"o-metadata__file-description\">Consensus habitat suitability scores for littoral seagrass\nhabitat in the Wadden Sea.</div><div class=\"o-metadata__file-name\">WaddenSea_littoral_seagrass_habitat_consensus_score.tif<br></div></div><div class=\"o-metadata__file-usage-entry\">Spread in the habitat suitability scores (geotif; epsg:3035)<div class=\"o-metadata__file-description\">Spread in the habitat suitability scores for littoral\nseagrass habitat in the Wadden Sea.</div><div class=\"o-metadata__file-name\">WaddenSea_littoral_seagrass_habitat_ensemble_spread.tif<br></div></div><div class=\"o-metadata__file-usage-entry\">Reclassified habitat suitability scores (geotif; epsg:3035)<div class=\"o-metadata__file-description\">Reclassification (3 classes) of the consensus suitability\nscores for littoral seagrass habitat in the Wadden Sea.</div><div class=\"o-metadata__file-name\">WaddenSea_littoral_seagrass_habitat_3classes.tif<br></div></div>"
-  },
-  "title": "Data from: Consensus forecasting of intertidal seagrass habitat in the Wadden Sea",
+  "updated": "2022-06-01T13:44:03.528569+00:00",
   "links": {
     "self": "https://zenodo.org/api/records/5001184",
     "self_html": "https://zenodo.org/records/5001184",
@@ -143,217 +40,936 @@
     "quota_increase": "https://zenodo.org/api/records/5001184/quota-increase",
     "requests": "https://zenodo.org/api/records/5001184/requests"
   },
-  "updated": "2022-06-01T13:44:03.528569+00:00",
-  "recid": "5001184",
-  "revision": 3,
-  "files": [
-    {
-      "id": "9db50663-b911-4090-b04d-014ba0af99e7",
-      "key": "3_train.R",
-      "size": 4128,
-      "checksum": "md5:49580d19fd19eeab6a0b78f547756f4d",
-      "links": {
-        "self": "https://zenodo.org/api/records/5001184/files/3_train.R/content"
+  "revision_id": 3,
+  "parent": {
+    "id": "5001183",
+    "access": {
+      "owned_by": {
+        "user": "90070"
       }
     },
-    {
-      "id": "0f0efd9b-bd57-414b-97b2-2994e33907d7",
-      "key": "taub.mean.tif",
-      "size": 2121152,
-      "checksum": "md5:29b54fbee14f058d09b83efb5005ebac",
-      "links": {
-        "self": "https://zenodo.org/api/records/5001184/files/taub.mean.tif/content"
-      }
+    "communities": {
+      "ids": [
+        "734b6452-1f40-4db0-b218-08ab1d568b7f"
+      ],
+      "default": "734b6452-1f40-4db0-b218-08ab1d568b7f",
+      "entries": [
+        {
+          "id": "734b6452-1f40-4db0-b218-08ab1d568b7f",
+          "created": "2020-02-04T14:03:17.992421+00:00",
+          "updated": "2024-02-01T21:26:57.292847+00:00",
+          "links": {},
+          "revision_id": 3,
+          "slug": "dryad",
+          "metadata": {
+            "title": "Dryad",
+            "description": "Dryad is an international open-access repository of research data, especially data underlying scientific and medical publications. Dryad is a curated general-purpose repository that makes data discoverable, freely reusable, and citable.",
+            "curation_policy": "<p>The Dryad collection in Zenodo contains datasets mirrored from the Dryad Digital Repository. If you want your dataset to appear here, submit it through <a href=\"https://datadryad.org\">https://datadryad.org</a>. No other datasets will be accepted.</p>",
+            "page": "<p>Dryad is a community-governed open data publishing and curation repository. Through Dryad and Zenodo&#39;s partnership, Zenodo hosts a preservation copy of Dryad datasets, available through this Zenodo Community. For more information or to access the original published datasets, visit&nbsp;<a href=\"https://datadryad.org/\">https://datadryad.org</a>.</p>",
+            "type": {
+              "id": "organization"
+            },
+            "website": "https://datadryad.org",
+            "organizations": [
+              {
+                "id": "00x6h5n95"
+              }
+            ]
+          },
+          "access": {
+            "visibility": "public",
+            "members_visibility": "public",
+            "member_policy": "open",
+            "record_submission_policy": "open",
+            "review_policy": "open"
+          },
+          "custom_fields": {},
+          "deletion_status": {
+            "is_deleted": false,
+            "status": "P"
+          },
+          "children": {
+            "allow": false
+          }
+        }
+      ]
     },
-    {
-      "id": "5181e593-e1df-4088-818b-4d36e7d8ebfc",
-      "key": "WaddenSea_littoral_seagrass_habitat_3classes.tif",
-      "size": 881775,
-      "checksum": "md5:598e66e0f6884b0ff2bdaf4ddead3353",
-      "links": {
-        "self": "https://zenodo.org/api/records/5001184/files/WaddenSea_littoral_seagrass_habitat_3classes.tif/content"
-      }
-    },
-    {
-      "id": "17363c73-bad8-4e2a-a0af-1d96a594ed15",
-      "key": "TB.tif",
-      "size": 1006171,
-      "checksum": "md5:20eb64fb0c62f1c17b728cf280fc7fb9",
-      "links": {
-        "self": "https://zenodo.org/api/records/5001184/files/TB.tif/content"
-      }
-    },
-    {
-      "id": "7ac01287-8665-45da-b76c-92f0c88c079c",
-      "key": "2_prepare.R",
-      "size": 1015,
-      "checksum": "md5:183378d815954ed7fa31b332087a7545",
-      "links": {
-        "self": "https://zenodo.org/api/records/5001184/files/2_prepare.R/content"
-      }
-    },
-    {
-      "id": "53739828-b828-4d2c-b0c8-7bbea2caf031",
-      "key": "slope.tif",
-      "size": 2134659,
-      "checksum": "md5:379f3f36f8679c1840e61c0e005d5d61",
-      "links": {
-        "self": "https://zenodo.org/api/records/5001184/files/slope.tif/content"
-      }
-    },
-    {
-      "id": "e5535022-9b58-4177-9d5b-e6cd861dc503",
-      "key": "region.tif",
-      "size": 969518,
-      "checksum": "md5:2cf4cdd81be77d81a7ef31d6a9ae23d7",
-      "links": {
-        "self": "https://zenodo.org/api/records/5001184/files/region.tif/content"
-      }
-    },
-    {
-      "id": "9a2cd4f7-a548-45a3-9c8b-52b6f798f081",
-      "key": "sessionInfo.txt",
-      "size": 1381,
-      "checksum": "md5:0bdcb971770b10fd85a6018d825881dc",
-      "links": {
-        "self": "https://zenodo.org/api/records/5001184/files/sessionInfo.txt/content"
-      }
-    },
-    {
-      "id": "7599a2f7-c4ad-45bb-a9b1-3274ab6fdc2a",
-      "key": "6_consensus.R",
-      "size": 2035,
-      "checksum": "md5:16d70bf6f5fb98c88543af9810849116",
-      "links": {
-        "self": "https://zenodo.org/api/records/5001184/files/6_consensus.R/content"
-      }
-    },
-    {
-      "id": "24414f66-7f1a-4f36-92d7-51aae24ccc84",
-      "key": "7_Boyce.R",
-      "size": 3923,
-      "checksum": "md5:2d914e24f5441ea056598aa564ccc8d4",
-      "links": {
-        "self": "https://zenodo.org/api/records/5001184/files/7_Boyce.R/content"
-      }
-    },
-    {
-      "id": "2ff10347-2155-43bf-9156-cdc77c88b995",
-      "key": "dland.tif",
-      "size": 1809000,
-      "checksum": "md5:5ade0d9e96cf52428b15f65dbc790efc",
-      "links": {
-        "self": "https://zenodo.org/api/records/5001184/files/dland.tif/content"
-      }
-    },
-    {
-      "id": "cf47c214-7d82-4e69-a298-bf0ee3f5dbc7",
-      "key": "exp.mean.tif",
-      "size": 2137048,
-      "checksum": "md5:0b7695feabe0a69e1178f86e4e925c8b",
-      "links": {
-        "self": "https://zenodo.org/api/records/5001184/files/exp.mean.tif/content"
-      }
-    },
-    {
-      "id": "3433ac78-b51f-4d2e-b32d-607e7fa60156",
-      "key": "4_gop.R",
-      "size": 8930,
-      "checksum": "md5:6996482266004d18f38f72f5701b341d",
-      "links": {
-        "self": "https://zenodo.org/api/records/5001184/files/4_gop.R/content"
-      }
-    },
-    {
-      "id": "b2ee60a7-df10-44ae-9155-6a12d3c293fc",
-      "key": "func_seagrass.R",
-      "size": 514,
-      "checksum": "md5:e57a86a23eb8b53cbd3062832d24bd2c",
-      "links": {
-        "self": "https://zenodo.org/api/records/5001184/files/func_seagrass.R/content"
-      }
-    },
-    {
-      "id": "1853f37e-04ff-4db8-8f6f-0bc320784d16",
-      "key": "WaddenSea_littoral_seagrass_habitat_ensemble_spread.tif",
-      "size": 2113631,
-      "checksum": "md5:844000475e61d43752da7be400541b6d",
-      "links": {
-        "self": "https://zenodo.org/api/records/5001184/files/WaddenSea_littoral_seagrass_habitat_ensemble_spread.tif/content"
-      }
-    },
-    {
-      "id": "a0437c8d-30bc-4125-b1d5-616d696f972c",
-      "key": "WaddenSea_littoral_seagrass_habitat_consensus_score.tif",
-      "size": 1993707,
-      "checksum": "md5:86adc2596426e66841a552a4b6afa038",
-      "links": {
-        "self": "https://zenodo.org/api/records/5001184/files/WaddenSea_littoral_seagrass_habitat_consensus_score.tif/content"
-      }
-    },
-    {
-      "id": "46bfad8f-4c5d-4d22-9e5d-ac390739f58f",
-      "key": "shapefile_presence_only.zip",
-      "size": 97674,
-      "checksum": "md5:47169234c7ce094e44ead0709e6a26a2",
-      "links": {
-        "self": "https://zenodo.org/api/records/5001184/files/shapefile_presence_only.zip/content"
-      }
-    },
-    {
-      "id": "857c825b-c399-40a9-a4cc-8c263e546926",
-      "key": "1_impute.R",
-      "size": 1198,
-      "checksum": "md5:bf2f15fb0435a542c737a906bb60417d",
-      "links": {
-        "self": "https://zenodo.org/api/records/5001184/files/1_impute.R/content"
-      }
-    },
-    {
-      "id": "4ef7c355-353e-4438-ab26-0776b53c051f",
-      "key": "5_ensemble.R",
-      "size": 2556,
-      "checksum": "md5:1c61168f3705df2f65f5bc2ffbd1992f",
-      "links": {
-        "self": "https://zenodo.org/api/records/5001184/files/5_ensemble.R/content"
-      }
-    },
-    {
-      "id": "3cb77558-aabf-4777-8c07-2454c5c58f39",
-      "key": "sg.prop.tif",
-      "size": 871302,
-      "checksum": "md5:b635d15763822d26ae2e8449f5f17cad",
-      "links": {
-        "self": "https://zenodo.org/api/records/5001184/files/sg.prop.tif/content"
-      }
-    },
-    {
-      "id": "c7e475f8-2472-4604-b512-2cb225fa7e3d",
-      "key": "taub.Q75.tif",
-      "size": 2110834,
-      "checksum": "md5:0c5171b3718f5bce18ff7cf93bf747f4",
-      "links": {
-        "self": "https://zenodo.org/api/records/5001184/files/taub.Q75.tif/content"
-      }
-    }
-  ],
-  "swh": null,
-  "owners": [
-    {
-      "id": "90070"
-    }
-  ],
-  "status": "published",
-  "stats": {
-    "downloads": 795,
-    "unique_downloads": 769,
-    "views": 164,
-    "unique_views": 160,
-    "version_downloads": 795,
-    "version_unique_downloads": 769,
-    "version_unique_views": 160,
-    "version_views": 164
+    "pids": {}
   },
-  "state": "done",
-  "submitted": true
+  "versions": {
+    "is_latest": true,
+    "index": 1
+  },
+  "is_published": true,
+  "is_draft": false,
+  "pids": {
+    "doi": {
+      "identifier": "10.5061/dryad.q9c54",
+      "provider": "external"
+    },
+    "oai": {
+      "identifier": "oai:zenodo.org:5001184",
+      "provider": "oai"
+    }
+  },
+  "metadata": {
+    "resource_type": {
+      "id": "dataset",
+      "title": {
+        "de": "Datensatz",
+        "en": "Dataset"
+      }
+    },
+    "creators": [
+      {
+        "person_or_org": {
+          "type": "personal",
+          "name": "Folmer, Eelke O.",
+          "given_name": "Eelke O.",
+          "family_name": "Folmer"
+        },
+        "affiliations": [
+          {
+            "name": "Utrecht University"
+          }
+        ]
+      },
+      {
+        "person_or_org": {
+          "type": "personal",
+          "name": "van Beusekom, Justus E. E.",
+          "given_name": "Justus E. E.",
+          "family_name": "van Beusekom"
+        },
+        "affiliations": [
+          {
+            "name": "Alfred-Wegener-Institut Helmholtz-Zentrum für Polar- und Meeresforschung, Bremerhaven, Germany"
+          }
+        ]
+      },
+      {
+        "person_or_org": {
+          "type": "personal",
+          "name": "Dolch, Tobias",
+          "given_name": "Tobias",
+          "family_name": "Dolch"
+        },
+        "affiliations": [
+          {
+            "name": "Alfred Wegener Institute for Polar and Marine Research"
+          }
+        ]
+      },
+      {
+        "person_or_org": {
+          "type": "personal",
+          "name": "Gräwe, Ulf",
+          "given_name": "Ulf",
+          "family_name": "Gräwe"
+        },
+        "affiliations": [
+          {
+            "name": "Leibniz Institute for Baltic Sea Research"
+          }
+        ]
+      },
+      {
+        "person_or_org": {
+          "type": "personal",
+          "name": "van Katwijk, Marieke M.",
+          "given_name": "Marieke M.",
+          "family_name": "van Katwijk"
+        },
+        "affiliations": [
+          {
+            "name": "Radboud University Nijmegen"
+          }
+        ]
+      },
+      {
+        "person_or_org": {
+          "type": "personal",
+          "name": "Kolbe, Kerstin",
+          "given_name": "Kerstin",
+          "family_name": "Kolbe"
+        },
+        "affiliations": [
+          {
+            "name": "Lower Saxony Water Management; Coastal Defence and Nature Conservation Agency (NLWKN); Am Sportplatz 23 Norden D-26506 Germany*"
+          }
+        ]
+      },
+      {
+        "person_or_org": {
+          "type": "personal",
+          "name": "Philippart, Catharina J. M.",
+          "given_name": "Catharina J. M.",
+          "family_name": "Philippart"
+        },
+        "affiliations": [
+          {
+            "name": "Royal Netherlands Institute for Sea Research"
+          }
+        ]
+      },
+      {
+        "person_or_org": {
+          "type": "personal",
+          "name": "Philippart, Catharina J.M.",
+          "given_name": "Catharina J.M.",
+          "family_name": "Philippart"
+        },
+        "affiliations": [
+          {
+            "name": "Utrecht University"
+          }
+        ]
+      }
+    ],
+    "title": "Data from: Consensus forecasting of intertidal seagrass habitat in the Wadden Sea",
+    "publisher": "Zenodo",
+    "publication_date": "2016-08-10",
+    "subjects": [
+      {
+        "subject": "habitat management"
+      },
+      {
+        "subject": "Zostera marina"
+      },
+      {
+        "subject": "Boyce index"
+      },
+      {
+        "subject": "model transferability"
+      },
+      {
+        "subject": "Zostera noltii"
+      },
+      {
+        "subject": "Habitat Distribution Model"
+      },
+      {
+        "subject": "ensemble forecasting"
+      }
+    ],
+    "related_identifiers": [
+      {
+        "identifier": "10.1111/1365-2664.12681",
+        "scheme": "doi",
+        "relation_type": {
+          "id": "iscitedby",
+          "title": {
+            "de": "Wird zitiert von",
+            "en": "Is cited by"
+          }
+        }
+      }
+    ],
+    "rights": [
+      {
+        "id": "cc0-1.0",
+        "title": {
+          "en": "Creative Commons Zero v1.0 Universal"
+        },
+        "description": {
+          "en": "CC0 waives copyright interest in a work you've created and dedicates it to the world-wide public domain. Use CC0 to opt out of copyright entirely and ensure your work has the widest reach."
+        },
+        "icon": "cc-cc0-icon",
+        "props": {
+          "url": "https://creativecommons.org/publicdomain/zero/1.0/legalcode",
+          "scheme": "spdx"
+        }
+      }
+    ],
+    "description": "After the dramatic eutrophication-induced decline of intertidal seagrasses in the 1970s, the Wadden Sea has shown diverging developments. In the northern Wadden Sea, seagrass beds have expanded and become denser, while in the southern Wadden Sea, only small beds with low shoot densities are found. A lack of documentation of historical distributions hampers conservation management. Yet, the recovery in the northern Wadden Sea provides opportunity to construct robust habitat suitability models to support management.\nWe tuned habitat distribution models based on 17 years of seagrass surveys in the northern Wadden Sea and high-resolution hydrodynamics and geomorphology for the entire Wadden Sea using five machine learning approaches. To obtain geographically transferable models, hyperparameters were tuned on the basis of prediction accuracy assessed by non-random, spatial cross-validation. The spatial cross-validation methodology was combined with a consensus modelling approach.\nThe predicted suitability scores correlated amongst each other and with the hold-out observations in the training area indicating that the models converged and were transferable across space. Prediction accuracy was improved by averaging the predictions of the best models.\nWe graphically examined the relationship between the consensus suitability score and independent presence-only data from outside the training area using the area-adjusted seagrass frequency per suitability class (continuous Boyce index). The Boyce index was positively correlated with the suitability score indicating the adequacy of the prediction methodology.\nWe used the plot of the continuous Boyce index against habitat suitability score to demarcate three habitat classes – unsuitable, marginal and suitable – for the entire international Wadden Sea. This information is valuable for habitat conservation and restoration management.\nDivergence between predicted suitability and actual distributions from the recent past indicates that unaccounted factors limit seagrass development in the southern Wadden Sea.\nSynthesis and applications. Our methodology and data enabled us to produce a robust and validated consensus habitat suitability model. We identified highly suitable areas where intertidal seagrass meadows may establish and persist. Our work provides scientific underpinning for effective conservation planning in a dynamic landscape and sets monitoring priorities.",
+    "additional_descriptions": [
+      {
+        "description": "<div class=\"o-metadata__file-usage-entry\">distance to land (geotif, epsg:3035)<div class=\"o-metadata__file-description\">used for imputing sediment</div><div class=\"o-metadata__file-name\">dland.tif<br></div></div><div class=\"o-metadata__file-usage-entry\">mean exposure time (geotif, epsg:3035)<div class=\"o-metadata__file-description\">Exposure time of the intertidal flats: mean fraction of time (between 0 and 1) that the seafloor is exposed to air.</div><div class=\"o-metadata__file-name\">exp.mean.tif<br></div></div><div class=\"o-metadata__file-usage-entry\">intertidal regions (geotif, epsg:3035)<div class=\"o-metadata__file-description\">Intertidal regions in the Wadden Sea: 1. Denmark; 2. Schleswig-Holstein; 3. Lower Saxony; 4. Netherlands</div><div class=\"o-metadata__file-name\">region.tif<br></div></div><div class=\"o-metadata__file-usage-entry\">seagrass occupation (geotif, epsg:3035)<div class=\"o-metadata__file-description\">Proportion of the 17 years that a cell was occupied. These data cover Schleswig-Holstein.</div><div class=\"o-metadata__file-name\">sg.prop.tif<br></div></div><div class=\"o-metadata__file-usage-entry\">bottom shear stress (geotif, epsg:3035)<div class=\"o-metadata__file-description\">mean bottom shear stress due to currents</div><div class=\"o-metadata__file-name\">taub.mean.tif<br></div></div><div class=\"o-metadata__file-usage-entry\">bottom shear stress Q75 (geotif, epsg:3035)<div class=\"o-metadata__file-description\">75th percentile of bottom shear stress due to currents</div><div class=\"o-metadata__file-name\">taub.Q75.tif<br></div></div><div class=\"o-metadata__file-usage-entry\">slope of seaflooor (geotif, epsg:3035)<div class=\"o-metadata__file-name\">slope.tif<br></div></div><div class=\"o-metadata__file-usage-entry\">tidal basins (geotif, epsg:3035)<div class=\"o-metadata__file-description\">39 tidal basin of the Wadden Sea. They are used to split the Schleswig-Holstein training area data for spatial cross-validation.</div><div class=\"o-metadata__file-name\">TB.tif<br></div></div><div class=\"o-metadata__file-usage-entry\">func_seagrass R script with libraries and helper functions<div class=\"o-metadata__file-name\">func_seagrass.R<br></div></div><div class=\"o-metadata__file-usage-entry\">1_impute: R script for imputation of sediment data<div class=\"o-metadata__file-name\">1_impute.R<br></div></div><div class=\"o-metadata__file-usage-entry\">2_prepare: R-script spatial subsetting and transformation<div class=\"o-metadata__file-name\">2_prepare.R<br></div></div><div class=\"o-metadata__file-usage-entry\">3_train: R-script model training<div class=\"o-metadata__file-description\">This script trains the ML algorithms on the basis of spatial and random cross-validation. It applies the caret machinery.</div><div class=\"o-metadata__file-name\">3_train.R<br></div></div><div class=\"o-metadata__file-usage-entry\">4_gop: R-script for computing goodness of prediction<div class=\"o-metadata__file-description\">Goodness of Prediction is computed for all models based on random and spatial cross-validation. The gop of the consensus model is also computed. The script outputs the predictions of the best (lowest RMSE) models and latex tables.</div><div class=\"o-metadata__file-name\">4_gop.R<br></div></div><div class=\"o-metadata__file-usage-entry\">5_ensemble: R-script for constructing the ensemble of predictions<div class=\"o-metadata__file-name\">5_ensemble.R<br></div></div><div class=\"o-metadata__file-usage-entry\">6_consensus: R script to produce the consensus predictions<div class=\"o-metadata__file-description\">This script produces the consensus predictions (weighted average and weighted prediction variance) on the basis of the ensemble of predictions. It also adds the presence only data.</div><div class=\"o-metadata__file-name\">6_consensus.R<br></div></div><div class=\"o-metadata__file-usage-entry\">7_Boyce: R script for validation with presence-only data<div class=\"o-metadata__file-description\">Area-adjusted frequency of the presence of seagrass (\"continuous Boyce index\") vs HSS (habitat suitability score) on the basis of a rolling mean.</div><div class=\"o-metadata__file-name\">7_Boyce.R<br></div></div><div class=\"o-metadata__file-usage-entry\">Presence only shapefile<div class=\"o-metadata__file-description\">A shapefile (epsg:3035) with observations/occurrences of seagrass. It is presence-only because absences are not systematically scored.</div><div class=\"o-metadata__file-name\">shapefile_presence_only.zip<br></div></div><div class=\"o-metadata__file-usage-entry\">sessionInfo<div class=\"o-metadata__file-description\">The output of the R-function sessionInfo() which shows the used versions of R and packages.</div><div class=\"o-metadata__file-name\"></div></div><div class=\"o-metadata__file-usage-entry\">Consensus habitat suitability scores (geotif; epsg:3035)<div class=\"o-metadata__file-description\">Consensus habitat suitability scores for littoral seagrass\nhabitat in the Wadden Sea.</div><div class=\"o-metadata__file-name\">WaddenSea_littoral_seagrass_habitat_consensus_score.tif<br></div></div><div class=\"o-metadata__file-usage-entry\">Spread in the habitat suitability scores (geotif; epsg:3035)<div class=\"o-metadata__file-description\">Spread in the habitat suitability scores for littoral\nseagrass habitat in the Wadden Sea.</div><div class=\"o-metadata__file-name\">WaddenSea_littoral_seagrass_habitat_ensemble_spread.tif<br></div></div><div class=\"o-metadata__file-usage-entry\">Reclassified habitat suitability scores (geotif; epsg:3035)<div class=\"o-metadata__file-description\">Reclassification (3 classes) of the consensus suitability\nscores for littoral seagrass habitat in the Wadden Sea.</div><div class=\"o-metadata__file-name\">WaddenSea_littoral_seagrass_habitat_3classes.tif<br></div></div>",
+        "type": {
+          "id": "notes",
+          "title": {
+            "de": "Anmerkungen",
+            "en": "Notes"
+          }
+        }
+      }
+    ],
+    "locations": {
+      "features": [
+        {
+          "place": "Netherlands"
+        },
+        {
+          "place": "Denmark"
+        },
+        {
+          "place": "North Sea"
+        },
+        {
+          "place": "Wadden Sea"
+        },
+        {
+          "place": "Germany"
+        }
+      ]
+    }
+  },
+  "custom_fields": {},
+  "access": {
+    "record": "public",
+    "files": "public",
+    "embargo": {
+      "active": false,
+      "reason": null
+    },
+    "status": "open"
+  },
+  "files": {
+    "enabled": true,
+    "order": [],
+    "count": 21,
+    "total_bytes": 18272151,
+    "entries": {
+      "3_train.R": {
+        "id": "9db50663-b911-4090-b04d-014ba0af99e7",
+        "checksum": "md5:49580d19fd19eeab6a0b78f547756f4d",
+        "ext": "r",
+        "size": 4128,
+        "mimetype": "application/octet-stream",
+        "storage_class": "L",
+        "key": "3_train.R",
+        "metadata": null,
+        "access": {
+          "hidden": false
+        },
+        "links": {
+          "self": "https://zenodo.org/api/records/5001184/files/3_train.R",
+          "content": "https://zenodo.org/api/records/5001184/files/3_train.R/content"
+        }
+      },
+      "taub.mean.tif": {
+        "id": "0f0efd9b-bd57-414b-97b2-2994e33907d7",
+        "checksum": "md5:29b54fbee14f058d09b83efb5005ebac",
+        "ext": "tiff",
+        "size": 2121152,
+        "mimetype": "image/tiff",
+        "storage_class": "L",
+        "key": "taub.mean.tif",
+        "metadata": null,
+        "access": {
+          "hidden": false
+        },
+        "links": {
+          "self": "https://zenodo.org/api/records/5001184/files/taub.mean.tif",
+          "content": "https://zenodo.org/api/records/5001184/files/taub.mean.tif/content",
+          "iiif_canvas": "https://zenodo.org/api/iiif/record:5001184/canvas/taub.mean.tif",
+          "iiif_base": "https://zenodo.org/api/iiif/record:5001184:taub.mean.tif",
+          "iiif_info": "https://zenodo.org/api/iiif/record:5001184:taub.mean.tif/info.json",
+          "iiif_api": "https://zenodo.org/api/iiif/record:5001184:taub.mean.tif/full/full/0/default.png"
+        }
+      },
+      "WaddenSea_littoral_seagrass_habitat_3classes.tif": {
+        "id": "5181e593-e1df-4088-818b-4d36e7d8ebfc",
+        "checksum": "md5:598e66e0f6884b0ff2bdaf4ddead3353",
+        "ext": "tiff",
+        "size": 881775,
+        "mimetype": "image/tiff",
+        "storage_class": "L",
+        "key": "WaddenSea_littoral_seagrass_habitat_3classes.tif",
+        "metadata": null,
+        "access": {
+          "hidden": false
+        },
+        "links": {
+          "self": "https://zenodo.org/api/records/5001184/files/WaddenSea_littoral_seagrass_habitat_3classes.tif",
+          "content": "https://zenodo.org/api/records/5001184/files/WaddenSea_littoral_seagrass_habitat_3classes.tif/content",
+          "iiif_canvas": "https://zenodo.org/api/iiif/record:5001184/canvas/WaddenSea_littoral_seagrass_habitat_3classes.tif",
+          "iiif_base": "https://zenodo.org/api/iiif/record:5001184:WaddenSea_littoral_seagrass_habitat_3classes.tif",
+          "iiif_info": "https://zenodo.org/api/iiif/record:5001184:WaddenSea_littoral_seagrass_habitat_3classes.tif/info.json",
+          "iiif_api": "https://zenodo.org/api/iiif/record:5001184:WaddenSea_littoral_seagrass_habitat_3classes.tif/full/full/0/default.png"
+        }
+      },
+      "TB.tif": {
+        "id": "17363c73-bad8-4e2a-a0af-1d96a594ed15",
+        "checksum": "md5:20eb64fb0c62f1c17b728cf280fc7fb9",
+        "ext": "tiff",
+        "size": 1006171,
+        "mimetype": "image/tiff",
+        "storage_class": "L",
+        "key": "TB.tif",
+        "metadata": null,
+        "access": {
+          "hidden": false
+        },
+        "links": {
+          "self": "https://zenodo.org/api/records/5001184/files/TB.tif",
+          "content": "https://zenodo.org/api/records/5001184/files/TB.tif/content",
+          "iiif_canvas": "https://zenodo.org/api/iiif/record:5001184/canvas/TB.tif",
+          "iiif_base": "https://zenodo.org/api/iiif/record:5001184:TB.tif",
+          "iiif_info": "https://zenodo.org/api/iiif/record:5001184:TB.tif/info.json",
+          "iiif_api": "https://zenodo.org/api/iiif/record:5001184:TB.tif/full/full/0/default.png"
+        }
+      },
+      "2_prepare.R": {
+        "id": "7ac01287-8665-45da-b76c-92f0c88c079c",
+        "checksum": "md5:183378d815954ed7fa31b332087a7545",
+        "ext": "r",
+        "size": 1015,
+        "mimetype": "application/octet-stream",
+        "storage_class": "L",
+        "key": "2_prepare.R",
+        "metadata": null,
+        "access": {
+          "hidden": false
+        },
+        "links": {
+          "self": "https://zenodo.org/api/records/5001184/files/2_prepare.R",
+          "content": "https://zenodo.org/api/records/5001184/files/2_prepare.R/content"
+        }
+      },
+      "slope.tif": {
+        "id": "53739828-b828-4d2c-b0c8-7bbea2caf031",
+        "checksum": "md5:379f3f36f8679c1840e61c0e005d5d61",
+        "ext": "tiff",
+        "size": 2134659,
+        "mimetype": "image/tiff",
+        "storage_class": "L",
+        "key": "slope.tif",
+        "metadata": null,
+        "access": {
+          "hidden": false
+        },
+        "links": {
+          "self": "https://zenodo.org/api/records/5001184/files/slope.tif",
+          "content": "https://zenodo.org/api/records/5001184/files/slope.tif/content",
+          "iiif_canvas": "https://zenodo.org/api/iiif/record:5001184/canvas/slope.tif",
+          "iiif_base": "https://zenodo.org/api/iiif/record:5001184:slope.tif",
+          "iiif_info": "https://zenodo.org/api/iiif/record:5001184:slope.tif/info.json",
+          "iiif_api": "https://zenodo.org/api/iiif/record:5001184:slope.tif/full/full/0/default.png"
+        }
+      },
+      "region.tif": {
+        "id": "e5535022-9b58-4177-9d5b-e6cd861dc503",
+        "checksum": "md5:2cf4cdd81be77d81a7ef31d6a9ae23d7",
+        "ext": "tiff",
+        "size": 969518,
+        "mimetype": "image/tiff",
+        "storage_class": "L",
+        "key": "region.tif",
+        "metadata": null,
+        "access": {
+          "hidden": false
+        },
+        "links": {
+          "self": "https://zenodo.org/api/records/5001184/files/region.tif",
+          "content": "https://zenodo.org/api/records/5001184/files/region.tif/content",
+          "iiif_canvas": "https://zenodo.org/api/iiif/record:5001184/canvas/region.tif",
+          "iiif_base": "https://zenodo.org/api/iiif/record:5001184:region.tif",
+          "iiif_info": "https://zenodo.org/api/iiif/record:5001184:region.tif/info.json",
+          "iiif_api": "https://zenodo.org/api/iiif/record:5001184:region.tif/full/full/0/default.png"
+        }
+      },
+      "sessionInfo.txt": {
+        "id": "9a2cd4f7-a548-45a3-9c8b-52b6f798f081",
+        "checksum": "md5:0bdcb971770b10fd85a6018d825881dc",
+        "ext": "txt",
+        "size": 1381,
+        "mimetype": "text/plain",
+        "storage_class": "L",
+        "key": "sessionInfo.txt",
+        "metadata": null,
+        "access": {
+          "hidden": false
+        },
+        "links": {
+          "self": "https://zenodo.org/api/records/5001184/files/sessionInfo.txt",
+          "content": "https://zenodo.org/api/records/5001184/files/sessionInfo.txt/content"
+        }
+      },
+      "6_consensus.R": {
+        "id": "7599a2f7-c4ad-45bb-a9b1-3274ab6fdc2a",
+        "checksum": "md5:16d70bf6f5fb98c88543af9810849116",
+        "ext": "r",
+        "size": 2035,
+        "mimetype": "application/octet-stream",
+        "storage_class": "L",
+        "key": "6_consensus.R",
+        "metadata": null,
+        "access": {
+          "hidden": false
+        },
+        "links": {
+          "self": "https://zenodo.org/api/records/5001184/files/6_consensus.R",
+          "content": "https://zenodo.org/api/records/5001184/files/6_consensus.R/content"
+        }
+      },
+      "7_Boyce.R": {
+        "id": "24414f66-7f1a-4f36-92d7-51aae24ccc84",
+        "checksum": "md5:2d914e24f5441ea056598aa564ccc8d4",
+        "ext": "r",
+        "size": 3923,
+        "mimetype": "application/octet-stream",
+        "storage_class": "L",
+        "key": "7_Boyce.R",
+        "metadata": null,
+        "access": {
+          "hidden": false
+        },
+        "links": {
+          "self": "https://zenodo.org/api/records/5001184/files/7_Boyce.R",
+          "content": "https://zenodo.org/api/records/5001184/files/7_Boyce.R/content"
+        }
+      },
+      "dland.tif": {
+        "id": "2ff10347-2155-43bf-9156-cdc77c88b995",
+        "checksum": "md5:5ade0d9e96cf52428b15f65dbc790efc",
+        "ext": "tiff",
+        "size": 1809000,
+        "mimetype": "image/tiff",
+        "storage_class": "L",
+        "key": "dland.tif",
+        "metadata": null,
+        "access": {
+          "hidden": false
+        },
+        "links": {
+          "self": "https://zenodo.org/api/records/5001184/files/dland.tif",
+          "content": "https://zenodo.org/api/records/5001184/files/dland.tif/content",
+          "iiif_canvas": "https://zenodo.org/api/iiif/record:5001184/canvas/dland.tif",
+          "iiif_base": "https://zenodo.org/api/iiif/record:5001184:dland.tif",
+          "iiif_info": "https://zenodo.org/api/iiif/record:5001184:dland.tif/info.json",
+          "iiif_api": "https://zenodo.org/api/iiif/record:5001184:dland.tif/full/full/0/default.png"
+        }
+      },
+      "exp.mean.tif": {
+        "id": "cf47c214-7d82-4e69-a298-bf0ee3f5dbc7",
+        "checksum": "md5:0b7695feabe0a69e1178f86e4e925c8b",
+        "ext": "tiff",
+        "size": 2137048,
+        "mimetype": "image/tiff",
+        "storage_class": "L",
+        "key": "exp.mean.tif",
+        "metadata": null,
+        "access": {
+          "hidden": false
+        },
+        "links": {
+          "self": "https://zenodo.org/api/records/5001184/files/exp.mean.tif",
+          "content": "https://zenodo.org/api/records/5001184/files/exp.mean.tif/content",
+          "iiif_canvas": "https://zenodo.org/api/iiif/record:5001184/canvas/exp.mean.tif",
+          "iiif_base": "https://zenodo.org/api/iiif/record:5001184:exp.mean.tif",
+          "iiif_info": "https://zenodo.org/api/iiif/record:5001184:exp.mean.tif/info.json",
+          "iiif_api": "https://zenodo.org/api/iiif/record:5001184:exp.mean.tif/full/full/0/default.png"
+        }
+      },
+      "4_gop.R": {
+        "id": "3433ac78-b51f-4d2e-b32d-607e7fa60156",
+        "checksum": "md5:6996482266004d18f38f72f5701b341d",
+        "ext": "r",
+        "size": 8930,
+        "mimetype": "application/octet-stream",
+        "storage_class": "L",
+        "key": "4_gop.R",
+        "metadata": null,
+        "access": {
+          "hidden": false
+        },
+        "links": {
+          "self": "https://zenodo.org/api/records/5001184/files/4_gop.R",
+          "content": "https://zenodo.org/api/records/5001184/files/4_gop.R/content"
+        }
+      },
+      "func_seagrass.R": {
+        "id": "b2ee60a7-df10-44ae-9155-6a12d3c293fc",
+        "checksum": "md5:e57a86a23eb8b53cbd3062832d24bd2c",
+        "ext": "r",
+        "size": 514,
+        "mimetype": "application/octet-stream",
+        "storage_class": "L",
+        "key": "func_seagrass.R",
+        "metadata": null,
+        "access": {
+          "hidden": false
+        },
+        "links": {
+          "self": "https://zenodo.org/api/records/5001184/files/func_seagrass.R",
+          "content": "https://zenodo.org/api/records/5001184/files/func_seagrass.R/content"
+        }
+      },
+      "WaddenSea_littoral_seagrass_habitat_ensemble_spread.tif": {
+        "id": "1853f37e-04ff-4db8-8f6f-0bc320784d16",
+        "checksum": "md5:844000475e61d43752da7be400541b6d",
+        "ext": "tiff",
+        "size": 2113631,
+        "mimetype": "image/tiff",
+        "storage_class": "L",
+        "key": "WaddenSea_littoral_seagrass_habitat_ensemble_spread.tif",
+        "metadata": null,
+        "access": {
+          "hidden": false
+        },
+        "links": {
+          "self": "https://zenodo.org/api/records/5001184/files/WaddenSea_littoral_seagrass_habitat_ensemble_spread.tif",
+          "content": "https://zenodo.org/api/records/5001184/files/WaddenSea_littoral_seagrass_habitat_ensemble_spread.tif/content",
+          "iiif_canvas": "https://zenodo.org/api/iiif/record:5001184/canvas/WaddenSea_littoral_seagrass_habitat_ensemble_spread.tif",
+          "iiif_base": "https://zenodo.org/api/iiif/record:5001184:WaddenSea_littoral_seagrass_habitat_ensemble_spread.tif",
+          "iiif_info": "https://zenodo.org/api/iiif/record:5001184:WaddenSea_littoral_seagrass_habitat_ensemble_spread.tif/info.json",
+          "iiif_api": "https://zenodo.org/api/iiif/record:5001184:WaddenSea_littoral_seagrass_habitat_ensemble_spread.tif/full/full/0/default.png"
+        }
+      },
+      "WaddenSea_littoral_seagrass_habitat_consensus_score.tif": {
+        "id": "a0437c8d-30bc-4125-b1d5-616d696f972c",
+        "checksum": "md5:86adc2596426e66841a552a4b6afa038",
+        "ext": "tiff",
+        "size": 1993707,
+        "mimetype": "image/tiff",
+        "storage_class": "L",
+        "key": "WaddenSea_littoral_seagrass_habitat_consensus_score.tif",
+        "metadata": null,
+        "access": {
+          "hidden": false
+        },
+        "links": {
+          "self": "https://zenodo.org/api/records/5001184/files/WaddenSea_littoral_seagrass_habitat_consensus_score.tif",
+          "content": "https://zenodo.org/api/records/5001184/files/WaddenSea_littoral_seagrass_habitat_consensus_score.tif/content",
+          "iiif_canvas": "https://zenodo.org/api/iiif/record:5001184/canvas/WaddenSea_littoral_seagrass_habitat_consensus_score.tif",
+          "iiif_base": "https://zenodo.org/api/iiif/record:5001184:WaddenSea_littoral_seagrass_habitat_consensus_score.tif",
+          "iiif_info": "https://zenodo.org/api/iiif/record:5001184:WaddenSea_littoral_seagrass_habitat_consensus_score.tif/info.json",
+          "iiif_api": "https://zenodo.org/api/iiif/record:5001184:WaddenSea_littoral_seagrass_habitat_consensus_score.tif/full/full/0/default.png"
+        }
+      },
+      "shapefile_presence_only.zip": {
+        "id": "46bfad8f-4c5d-4d22-9e5d-ac390739f58f",
+        "checksum": "md5:47169234c7ce094e44ead0709e6a26a2",
+        "ext": "zip",
+        "size": 97674,
+        "mimetype": "application/zip",
+        "storage_class": "L",
+        "key": "shapefile_presence_only.zip",
+        "metadata": null,
+        "access": {
+          "hidden": false
+        },
+        "links": {
+          "self": "https://zenodo.org/api/records/5001184/files/shapefile_presence_only.zip",
+          "content": "https://zenodo.org/api/records/5001184/files/shapefile_presence_only.zip/content",
+          "container": "https://zenodo.org/api/records/5001184/files/shapefile_presence_only.zip/container"
+        }
+      },
+      "1_impute.R": {
+        "id": "857c825b-c399-40a9-a4cc-8c263e546926",
+        "checksum": "md5:bf2f15fb0435a542c737a906bb60417d",
+        "ext": "r",
+        "size": 1198,
+        "mimetype": "application/octet-stream",
+        "storage_class": "L",
+        "key": "1_impute.R",
+        "metadata": null,
+        "access": {
+          "hidden": false
+        },
+        "links": {
+          "self": "https://zenodo.org/api/records/5001184/files/1_impute.R",
+          "content": "https://zenodo.org/api/records/5001184/files/1_impute.R/content"
+        }
+      },
+      "5_ensemble.R": {
+        "id": "4ef7c355-353e-4438-ab26-0776b53c051f",
+        "checksum": "md5:1c61168f3705df2f65f5bc2ffbd1992f",
+        "ext": "r",
+        "size": 2556,
+        "mimetype": "application/octet-stream",
+        "storage_class": "L",
+        "key": "5_ensemble.R",
+        "metadata": null,
+        "access": {
+          "hidden": false
+        },
+        "links": {
+          "self": "https://zenodo.org/api/records/5001184/files/5_ensemble.R",
+          "content": "https://zenodo.org/api/records/5001184/files/5_ensemble.R/content"
+        }
+      },
+      "sg.prop.tif": {
+        "id": "3cb77558-aabf-4777-8c07-2454c5c58f39",
+        "checksum": "md5:b635d15763822d26ae2e8449f5f17cad",
+        "ext": "tiff",
+        "size": 871302,
+        "mimetype": "image/tiff",
+        "storage_class": "L",
+        "key": "sg.prop.tif",
+        "metadata": null,
+        "access": {
+          "hidden": false
+        },
+        "links": {
+          "self": "https://zenodo.org/api/records/5001184/files/sg.prop.tif",
+          "content": "https://zenodo.org/api/records/5001184/files/sg.prop.tif/content",
+          "iiif_canvas": "https://zenodo.org/api/iiif/record:5001184/canvas/sg.prop.tif",
+          "iiif_base": "https://zenodo.org/api/iiif/record:5001184:sg.prop.tif",
+          "iiif_info": "https://zenodo.org/api/iiif/record:5001184:sg.prop.tif/info.json",
+          "iiif_api": "https://zenodo.org/api/iiif/record:5001184:sg.prop.tif/full/full/0/default.png"
+        }
+      },
+      "taub.Q75.tif": {
+        "id": "c7e475f8-2472-4604-b512-2cb225fa7e3d",
+        "checksum": "md5:0c5171b3718f5bce18ff7cf93bf747f4",
+        "ext": "tiff",
+        "size": 2110834,
+        "mimetype": "image/tiff",
+        "storage_class": "L",
+        "key": "taub.Q75.tif",
+        "metadata": null,
+        "access": {
+          "hidden": false
+        },
+        "links": {
+          "self": "https://zenodo.org/api/records/5001184/files/taub.Q75.tif",
+          "content": "https://zenodo.org/api/records/5001184/files/taub.Q75.tif/content",
+          "iiif_canvas": "https://zenodo.org/api/iiif/record:5001184/canvas/taub.Q75.tif",
+          "iiif_base": "https://zenodo.org/api/iiif/record:5001184:taub.Q75.tif",
+          "iiif_info": "https://zenodo.org/api/iiif/record:5001184:taub.Q75.tif/info.json",
+          "iiif_api": "https://zenodo.org/api/iiif/record:5001184:taub.Q75.tif/full/full/0/default.png"
+        }
+      }
+    }
+  },
+  "media_files": {
+    "enabled": false,
+    "order": [],
+    "count": 0,
+    "total_bytes": 0,
+    "entries": {}
+  },
+  "status": "published",
+  "deletion_status": {
+    "is_deleted": false,
+    "status": "P"
+  },
+  "swh": {},
+  "ui": {
+    "publication_date_l10n_medium": "Aug 10, 2016",
+    "publication_date_l10n_long": "August 10, 2016",
+    "created_date_l10n_long": "June 20, 2021",
+    "updated_date_l10n_long": "June 1, 2022",
+    "resource_type": {
+      "id": "dataset",
+      "title_l10n": "Dataset"
+    },
+    "custom_fields": {},
+    "access_status": {
+      "id": "open",
+      "title_l10n": "Open",
+      "description_l10n": "The record and files are publicly accessible.",
+      "icon": "unlock",
+      "embargo_date_l10n": null,
+      "message_class": ""
+    },
+    "creators": {
+      "creators": [
+        {
+          "person_or_org": {
+            "type": "personal",
+            "name": "Folmer, Eelke O.",
+            "given_name": "Eelke O.",
+            "family_name": "Folmer"
+          },
+          "affiliations": [
+            [
+              1,
+              "Utrecht University"
+            ]
+          ]
+        },
+        {
+          "person_or_org": {
+            "type": "personal",
+            "name": "van Beusekom, Justus E. E.",
+            "given_name": "Justus E. E.",
+            "family_name": "van Beusekom"
+          },
+          "affiliations": [
+            [
+              2,
+              "Alfred-Wegener-Institut Helmholtz-Zentrum für Polar- und Meeresforschung, Bremerhaven, Germany"
+            ]
+          ]
+        },
+        {
+          "person_or_org": {
+            "type": "personal",
+            "name": "Dolch, Tobias",
+            "given_name": "Tobias",
+            "family_name": "Dolch"
+          },
+          "affiliations": [
+            [
+              3,
+              "Alfred Wegener Institute for Polar and Marine Research"
+            ]
+          ]
+        },
+        {
+          "person_or_org": {
+            "type": "personal",
+            "name": "Gräwe, Ulf",
+            "given_name": "Ulf",
+            "family_name": "Gräwe"
+          },
+          "affiliations": [
+            [
+              4,
+              "Leibniz Institute for Baltic Sea Research"
+            ]
+          ]
+        },
+        {
+          "person_or_org": {
+            "type": "personal",
+            "name": "van Katwijk, Marieke M.",
+            "given_name": "Marieke M.",
+            "family_name": "van Katwijk"
+          },
+          "affiliations": [
+            [
+              5,
+              "Radboud University Nijmegen"
+            ]
+          ]
+        },
+        {
+          "person_or_org": {
+            "type": "personal",
+            "name": "Kolbe, Kerstin",
+            "given_name": "Kerstin",
+            "family_name": "Kolbe"
+          },
+          "affiliations": [
+            [
+              6,
+              "Lower Saxony Water Management; Coastal Defence and Nature Conservation Agency (NLWKN); Am Sportplatz 23 Norden D-26506 Germany*"
+            ]
+          ]
+        },
+        {
+          "person_or_org": {
+            "type": "personal",
+            "name": "Philippart, Catharina J. M.",
+            "given_name": "Catharina J. M.",
+            "family_name": "Philippart"
+          },
+          "affiliations": [
+            [
+              7,
+              "Royal Netherlands Institute for Sea Research"
+            ]
+          ]
+        },
+        {
+          "person_or_org": {
+            "type": "personal",
+            "name": "Philippart, Catharina J.M.",
+            "given_name": "Catharina J.M.",
+            "family_name": "Philippart"
+          },
+          "affiliations": [
+            [
+              1,
+              "Utrecht University"
+            ]
+          ]
+        }
+      ],
+      "affiliations": [
+        [
+          1,
+          "Utrecht University",
+          null
+        ],
+        [
+          2,
+          "Alfred-Wegener-Institut Helmholtz-Zentrum für Polar- und Meeresforschung, Bremerhaven, Germany",
+          null
+        ],
+        [
+          3,
+          "Alfred Wegener Institute for Polar and Marine Research",
+          null
+        ],
+        [
+          4,
+          "Leibniz Institute for Baltic Sea Research",
+          null
+        ],
+        [
+          5,
+          "Radboud University Nijmegen",
+          null
+        ],
+        [
+          6,
+          "Lower Saxony Water Management; Coastal Defence and Nature Conservation Agency (NLWKN); Am Sportplatz 23 Norden D-26506 Germany*",
+          null
+        ],
+        [
+          7,
+          "Royal Netherlands Institute for Sea Research",
+          null
+        ]
+      ]
+    },
+    "description_stripped": "After the dramatic eutrophication-induced decline of intertidal seagrasses in the 1970s, the Wadden Sea has shown diverging developments. In the northern Wadden Sea, seagrass beds have expanded and become denser, while in the southern Wadden Sea, only small beds with low shoot densities are found. A lack of documentation of historical distributions hampers conservation management. Yet, the recovery in the northern Wadden Sea provides opportunity to construct robust habitat suitability models to support management.\nWe tuned habitat distribution models based on 17 years of seagrass surveys in the northern Wadden Sea and high-resolution hydrodynamics and geomorphology for the entire Wadden Sea using five machine learning approaches. To obtain geographically transferable models, hyperparameters were tuned on the basis of prediction accuracy assessed by non-random, spatial cross-validation. The spatial cross-validation methodology was combined with a consensus modelling approach.\nThe predicted suitability scores correlated amongst each other and with the hold-out observations in the training area indicating that the models converged and were transferable across space. Prediction accuracy was improved by averaging the predictions of the best models.\nWe graphically examined the relationship between the consensus suitability score and independent presence-only data from outside the training area using the area-adjusted seagrass frequency per suitability class (continuous Boyce index). The Boyce index was positively correlated with the suitability score indicating the adequacy of the prediction methodology.\nWe used the plot of the continuous Boyce index against habitat suitability score to demarcate three habitat classes – unsuitable, marginal and suitable – for the entire international Wadden Sea. This information is valuable for habitat conservation and restoration management.\nDivergence between predicted suitability and actual distributions from the recent past indicates that unaccounted factors limit seagrass development in the southern Wadden Sea.\nSynthesis and applications. Our methodology and data enabled us to produce a robust and validated consensus habitat suitability model. We identified highly suitable areas where intertidal seagrass meadows may establish and persist. Our work provides scientific underpinning for effective conservation planning in a dynamic landscape and sets monitoring priorities.",
+    "version": "v1",
+    "related_identifiers": [
+      {
+        "identifier": "10.1111/1365-2664.12681",
+        "relation_type": {
+          "id": "iscitedby",
+          "title_l10n": "Is cited by"
+        },
+        "scheme": "doi"
+      }
+    ],
+    "additional_descriptions": [
+      {
+        "description": "<div class=\"o-metadata__file-usage-entry\">distance to land (geotif, epsg:3035)<div class=\"o-metadata__file-description\">used for imputing sediment</div><div class=\"o-metadata__file-name\">dland.tif<br></div></div><div class=\"o-metadata__file-usage-entry\">mean exposure time (geotif, epsg:3035)<div class=\"o-metadata__file-description\">Exposure time of the intertidal flats: mean fraction of time (between 0 and 1) that the seafloor is exposed to air.</div><div class=\"o-metadata__file-name\">exp.mean.tif<br></div></div><div class=\"o-metadata__file-usage-entry\">intertidal regions (geotif, epsg:3035)<div class=\"o-metadata__file-description\">Intertidal regions in the Wadden Sea: 1. Denmark; 2. Schleswig-Holstein; 3. Lower Saxony; 4. Netherlands</div><div class=\"o-metadata__file-name\">region.tif<br></div></div><div class=\"o-metadata__file-usage-entry\">seagrass occupation (geotif, epsg:3035)<div class=\"o-metadata__file-description\">Proportion of the 17 years that a cell was occupied. These data cover Schleswig-Holstein.</div><div class=\"o-metadata__file-name\">sg.prop.tif<br></div></div><div class=\"o-metadata__file-usage-entry\">bottom shear stress (geotif, epsg:3035)<div class=\"o-metadata__file-description\">mean bottom shear stress due to currents</div><div class=\"o-metadata__file-name\">taub.mean.tif<br></div></div><div class=\"o-metadata__file-usage-entry\">bottom shear stress Q75 (geotif, epsg:3035)<div class=\"o-metadata__file-description\">75th percentile of bottom shear stress due to currents</div><div class=\"o-metadata__file-name\">taub.Q75.tif<br></div></div><div class=\"o-metadata__file-usage-entry\">slope of seaflooor (geotif, epsg:3035)<div class=\"o-metadata__file-name\">slope.tif<br></div></div><div class=\"o-metadata__file-usage-entry\">tidal basins (geotif, epsg:3035)<div class=\"o-metadata__file-description\">39 tidal basin of the Wadden Sea. They are used to split the Schleswig-Holstein training area data for spatial cross-validation.</div><div class=\"o-metadata__file-name\">TB.tif<br></div></div><div class=\"o-metadata__file-usage-entry\">func_seagrass R script with libraries and helper functions<div class=\"o-metadata__file-name\">func_seagrass.R<br></div></div><div class=\"o-metadata__file-usage-entry\">1_impute: R script for imputation of sediment data<div class=\"o-metadata__file-name\">1_impute.R<br></div></div><div class=\"o-metadata__file-usage-entry\">2_prepare: R-script spatial subsetting and transformation<div class=\"o-metadata__file-name\">2_prepare.R<br></div></div><div class=\"o-metadata__file-usage-entry\">3_train: R-script model training<div class=\"o-metadata__file-description\">This script trains the ML algorithms on the basis of spatial and random cross-validation. It applies the caret machinery.</div><div class=\"o-metadata__file-name\">3_train.R<br></div></div><div class=\"o-metadata__file-usage-entry\">4_gop: R-script for computing goodness of prediction<div class=\"o-metadata__file-description\">Goodness of Prediction is computed for all models based on random and spatial cross-validation. The gop of the consensus model is also computed. The script outputs the predictions of the best (lowest RMSE) models and latex tables.</div><div class=\"o-metadata__file-name\">4_gop.R<br></div></div><div class=\"o-metadata__file-usage-entry\">5_ensemble: R-script for constructing the ensemble of predictions<div class=\"o-metadata__file-name\">5_ensemble.R<br></div></div><div class=\"o-metadata__file-usage-entry\">6_consensus: R script to produce the consensus predictions<div class=\"o-metadata__file-description\">This script produces the consensus predictions (weighted average and weighted prediction variance) on the basis of the ensemble of predictions. It also adds the presence only data.</div><div class=\"o-metadata__file-name\">6_consensus.R<br></div></div><div class=\"o-metadata__file-usage-entry\">7_Boyce: R script for validation with presence-only data<div class=\"o-metadata__file-description\">Area-adjusted frequency of the presence of seagrass (\"continuous Boyce index\") vs HSS (habitat suitability score) on the basis of a rolling mean.</div><div class=\"o-metadata__file-name\">7_Boyce.R<br></div></div><div class=\"o-metadata__file-usage-entry\">Presence only shapefile<div class=\"o-metadata__file-description\">A shapefile (epsg:3035) with observations/occurrences of seagrass. It is presence-only because absences are not systematically scored.</div><div class=\"o-metadata__file-name\">shapefile_presence_only.zip<br></div></div><div class=\"o-metadata__file-usage-entry\">sessionInfo<div class=\"o-metadata__file-description\">The output of the R-function sessionInfo() which shows the used versions of R and packages.</div><div class=\"o-metadata__file-name\"></div></div><div class=\"o-metadata__file-usage-entry\">Consensus habitat suitability scores (geotif; epsg:3035)<div class=\"o-metadata__file-description\">Consensus habitat suitability scores for littoral seagrass\nhabitat in the Wadden Sea.</div><div class=\"o-metadata__file-name\">WaddenSea_littoral_seagrass_habitat_consensus_score.tif<br></div></div><div class=\"o-metadata__file-usage-entry\">Spread in the habitat suitability scores (geotif; epsg:3035)<div class=\"o-metadata__file-description\">Spread in the habitat suitability scores for littoral\nseagrass habitat in the Wadden Sea.</div><div class=\"o-metadata__file-name\">WaddenSea_littoral_seagrass_habitat_ensemble_spread.tif<br></div></div><div class=\"o-metadata__file-usage-entry\">Reclassified habitat suitability scores (geotif; epsg:3035)<div class=\"o-metadata__file-description\">Reclassification (3 classes) of the consensus suitability\nscores for littoral seagrass habitat in the Wadden Sea.</div><div class=\"o-metadata__file-name\">WaddenSea_littoral_seagrass_habitat_3classes.tif<br></div></div>",
+        "type": {
+          "id": "notes",
+          "title_l10n": "Notes"
+        }
+      }
+    ],
+    "rights": [
+      {
+        "id": "cc0-1.0",
+        "title_l10n": "Creative Commons Zero v1.0 Universal",
+        "description_l10n": "CC0 waives copyright interest in a work you've created and dedicates it to the world-wide public domain. Use CC0 to opt out of copyright entirely and ensure your work has the widest reach.",
+        "icon": "cc-cc0-icon",
+        "props": {
+          "url": "https://creativecommons.org/publicdomain/zero/1.0/legalcode",
+          "scheme": "spdx"
+        }
+      }
+    ],
+    "is_draft": false,
+    "locations": {
+      "features": [
+        {
+          "place": "Netherlands"
+        },
+        {
+          "place": "Denmark"
+        },
+        {
+          "place": "North Sea"
+        },
+        {
+          "place": "Wadden Sea"
+        },
+        {
+          "place": "Germany"
+        }
+      ]
+    }
+  }
 }

@@ -100,6 +100,39 @@ def test_zenodo_recorded_record_round_trips_through_harvest(monkeypatch, no_slee
     assert zenodo.harvest_zenodo(ZENODO_URL) == [record]
 
 
+def test_zenodo_asks_for_inveniordm_json(monkeypatch, no_sleep):
+    seen = []
+
+    def get(url, params=None, headers=None, **kwargs):
+        seen.append(headers)
+        return zenodo_page([1], has_next=False)
+
+    monkeypatch.setattr(zenodo.requests, "get", get)
+    zenodo.harvest_zenodo(ZENODO_URL)
+    assert seen[0]["Accept"] == "application/vnd.inveniordm.v1+json"
+
+
+def test_zenodo_fetches_file_links_missing_from_search_results(monkeypatch, no_sleep):
+    hit = {"id": 7, "files": {"count": 1, "entries": {"a.csv": {"key": "a.csv", "size": 3}}},
+           "links": {"files": "https://zenodo.example/api/records/7/files"}}
+    listing = {"entries": [{"key": "a.csv", "size": 3, "links": {"content": "https://z/a.csv/content"}}]}
+    page = FakeResponse(json_data={"hits": {"total": 1, "hits": [hit]}, "links": {}})
+    script = Script(page, FakeResponse(503), FakeResponse(json_data=listing))
+    accept = []
+
+    def get(url, params=None, headers=None, **kwargs):
+        accept.append((headers or {}).get("Accept"))
+        return script(url, params=params)
+
+    monkeypatch.setattr(zenodo.requests, "get", get)
+
+    records = zenodo.harvest_zenodo(ZENODO_URL)
+
+    assert records[0]["file_list"] == listing                 # fetched after one 503 retry
+    assert script.calls[-1][0] == "https://zenodo.example/api/records/7/files"
+    assert accept[-1] == "application/json"                   # file-list endpoint rejects the RDM type
+
+
 # ---------------------------------------------------------------- GBIF
 
 class FakeSession:
